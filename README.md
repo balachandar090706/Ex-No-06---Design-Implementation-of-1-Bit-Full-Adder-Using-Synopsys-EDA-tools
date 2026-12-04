@@ -53,15 +53,17 @@ The aim is to design and implement a 1-bit Full Adder using Synopsys EDA tool an
 ## Schematic Diagram
 ### 1. Schematic of 1-Bit Full Adder:
 
-<img width="712" height="337" alt="Screenshot 2026-11-10 155301" src="https://github.com/user-attachments/assets/3e905133-3777-445a-9e2c-e1cb69b58c72" />
+<img width="1423" height="673" alt="VLSI EXP 6 IP" src="https://github.com/user-attachments/assets/82ab04e2-48a6-48fa-86f2-0726c8f3ded7" />
+
 
 
 
 ## Output
 ### Transient Analysis Output:
-<img width="931" height="467" alt="Screenshot 2026-11-10 155335" src="https://github.com/user-attachments/assets/e2d05621-8d77-4425-9354-bac9075b2d43" />
 
-<img width="959" height="452" alt="Screenshot 2026-11-10 155421" src="https://github.com/user-attachments/assets/d8535c76-6abc-496f-88bb-cc7f1c9fce7b" />
+<img width="1423" height="673" alt="VLSI EXP 6 IP" src="https://github.com/user-attachments/assets/8a48e07e-7608-4825-baa7-160278d45e19" />
+
+
 
 
 ## Results
